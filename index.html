@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fffdf5">
+  <title>Portfolio · 视觉设计 &amp; UI/UX</title>
+  <meta name="description" content="视觉传达设计学生的交互作品集。下拉工牌查看个人简历，探索创课平台、飞猪寻宝记与好省 App。">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" as="font" type="font/woff" href="assets/fonts/Inter_700Bold.woff" crossorigin>
+  <link rel="preload" as="image" href="assets/images/portrait.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="projects.js"></script>
+  <script defer src="dimensions.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <symbol id="bloom" viewBox="0 0 64 64">
+      <g fill="currentColor">
+        <rect x="21" width="22" height="64" rx="11"/><rect x="21" width="22" height="64" rx="11" transform="rotate(45 32 32)"/>
+        <rect x="21" width="22" height="64" rx="11" transform="rotate(90 32 32)"/><rect x="21" width="22" height="64" rx="11" transform="rotate(135 32 32)"/>
+      </g>
+      <g fill="var(--face,white)" transform="rotate(-10 32 32)"><ellipse cx="25" cy="29" rx="3.7" ry="7.7"/><ellipse cx="39" cy="29" rx="3.7" ry="7.7"/><path d="M23 40Q32 49 41 40" stroke="var(--face,white)" stroke-linecap="round" stroke-width="3" fill="none"/></g>
+    </symbol>
+    <symbol id="spark" viewBox="0 0 48 48"><path fill="currentColor" d="M24 0C27.6 17.8 30.2 20.4 48 24 30.2 27.6 27.6 30.2 24 48 20.4 30.2 17.8 27.6 0 24 17.8 20.4 20.4 17.8 24 0Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 40 40"><path stroke="currentColor" stroke-width="6.6" d="M20 0V40M0 20H40M5.86 5.86L34.14 34.14M5.86 34.14L34.14 5.86"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="tiles" viewBox="0 0 24 24"><g fill="currentColor"><rect x="2" y="2" width="9" height="9" rx="2"/><rect x="13" y="2" width="9" height="9" rx="2"/><rect x="2" y="13" width="9" height="9" rx="2"/><rect x="13" y="13" width="9" height="9" rx="2"/></g></symbol>
+    <symbol id="lines" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 5H21M3 12H21M3 19H21"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><g stroke="currentColor" stroke-linecap="round" stroke-width="1.8" fill="none"><path d="M3 9V4q0-1 1-1h5m6 0h5q1 0 1 1v5m0 6v5q0 1-1 1h-5m-6 0H4q-1 0-1-1v-5"/></g></symbol>
+    <symbol id="globe" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="20" cy="20" r="18"/><ellipse cx="20" cy="20" rx="9.1" ry="18"/><path d="M2 20H38M5.3 10.3C13 14 27 14 34.7 10.3M5.3 29.7C13 26 27 26 34.7 29.7M20 2V38"/></g></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="fold" viewBox="0 0 24 24"><path d="m2 5 6-2 8 3 6-2v15l-6 2-8-3-6 2zM8 3v15m8-12v15" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none"/></symbol>
+    <symbol id="tag" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" fill="none"><rect x="4" y="5" width="16" height="17" rx="2"/><path d="M12 0v8m-3 5h6m-6 4h4"/></g></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+<a class="skip" href="#works">跳到精选作品</a>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="Portfolio 首页"><svg aria-hidden="true"><use href="#bloom"/></svg><span>Portfolio</span></a>
+  <nav aria-label="主导航">
+    <a class="nav-link about-link" href="#about">关于我</a>
+    <a class="nav-link resume-link" href="#resume">简历</a>
+    <a class="nav-link work-link" href="#works">作品集<sup class="total"></sup></a>
+    <button class="sound round" aria-label="开启音效" aria-pressed="false" title="开启音效"><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></button>
+  </nav>
+</header>
+<main>
+  <section class="hero" id="home" aria-label="作品集封面">
+    <h1 class="mast" aria-label="Portfolio"><span class="port" aria-hidden="true">Por<span class="terminal">t</span></span><span class="folio" aria-hidden="true">folio<span class="copyright">©</span></span></h1>
+    <div class="intro" id="bio-panel" aria-hidden="true">
+      <div class="bio-left">
+        <h2>Hello<span>!</span></h2>
+        <p>我是一名视觉传达设计专业的学生，<br>正在寻找视觉设计与 UI/UX 设计的机会。</p>
+      </div>
+      <div class="bio-right">
+        <h3>先想想，下一步点哪里？</h3>
+        <p>我喜欢把复杂的操作变得直观，也喜欢给界面留点惊喜。比如把旅行目的地做成可以点亮的小岛，把我的简历藏进这张工牌。</p>
+        <a href="#resume" class="cv-link">查看个人简历 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="rig">
+      <div class="ribbon" aria-hidden="true">
+        <div class="woven"><div class="webbing-print"></div><i></i></div>
+      </div>
+      <img class="hook" src="assets/clip.svg" draggable="false" alt="">
+      <button class="pass" aria-pressed="false" aria-label="下拉工牌打开简历，点击翻面看个人介绍" aria-describedby="badge-help">
+        <span class="flip">
+          <span class="face front">
+            <span class="cutout"></span>
+            <span class="id-heading">Designer<svg aria-hidden="true"><use href="#sun"/></svg></span>
+            <span class="headshot"><img src="assets/images/portrait.webp" alt="设计师的黑白照片" draggable="false" fetchpriority="high"></span>
+            <span class="id-foot"><i class="barcode"></i><b>VISUAL<br>UI/UX</b></span>
+            <span class="sticker" aria-hidden="true">
+              <svg viewBox="0 0 100 100">
+                <path id="sticker-path" fill="#d7ff2c" stroke="#fff" stroke-width="4.2" stroke-linejoin="round"/>
+                <g fill="#111" transform="rotate(2 50 50)">
+                  <ellipse cx="39" cy="42" rx="4.6" ry="10.1"/><ellipse cx="61" cy="42" rx="4.6" ry="10.1"/>
+                  <path d="M26 57C35 80 64 80 74 57M23 59L29 55M71 55L77 59" stroke="#111" stroke-linecap="round" stroke-width="4.2" fill="none"/>
+                </g>
+              </svg>
+            </span>
+          </span>
+          <span class="face back" aria-hidden="true">
+            <span class="cutout"></span>
+            <span class="back-name">About Me<svg aria-hidden="true"><use href="#bloom"/></svg></span>
+            <span class="back-line"><small>MAJOR</small>视觉传达设计</span>
+            <span class="back-line"><small>FOCUS</small>视觉设计 · UI/UX</span>
+            <span class="back-line"><small>INTERESTS</small>IP 形象 · 动效 · 插画</span>
+            <span class="back-foot"><i class="barcode"></i><span>2026</span></span>
+          </span>
+        </span>
+      </button>
+      <div class="pull-state" aria-live="polite"><i>↓</i><span>向下拉动</span></div>
+      <div class="doodle" aria-hidden="true"><svg viewBox="0 0 72 63" fill="none" stroke="currentColor" stroke-width="5.4" stroke-linecap="round"><path d="M37 51Q25 50 8 52"/><path d="M45 35Q31 25 19 18"/><path d="M62 24L56 4"/></svg></div>
+      <div class="tip" id="badge-help">
+        <svg class="loop" viewBox="0 0 131 78" fill="none" aria-hidden="true"><path d="M125 61C96 74 63 65 64 45C65 24 86 28 82 47C78 73 32 57 7 10M6 32Q4 19 6 6L27 17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4"/></svg>
+        <div><b lang="en">Pull me!</b><span>下拉看简历<span class="tap-note"> · 轻点翻面</span></span></div>
+      </div>
+    </div>
+    <div class="hero-foot">
+      <div class="discipline"><svg aria-hidden="true"><use href="#globe"/></svg><div><strong>视觉传达设计</strong><span>Visual &amp; UI/UX Design</span></div></div>
+      <a href="#works" class="browse">
+        <span class="preview" aria-hidden="true"></span><span>浏览作品</span>
+      </a>
+      <a class="scroll-tag mono" href="#works" aria-label="向下滚动到精选作品"><span>SCROLL DOWN</span><i></i></a>
+    </div>
+  </section>
+  <section class="works" id="works" aria-labelledby="works-heading">
+    <div class="shelf-head">
+      <div><p class="eyebrow"><svg aria-hidden="true"><use href="#sun"/></svg>SELECTED WORKS</p><h2 id="works-heading">精选作品<span>.</span></h2></div>
+      <div class="view-toggle" role="group" aria-label="作品展示方式">
+        <button data-layout="tags" aria-label="吊牌视图" aria-pressed="true"><svg aria-hidden="true"><use href="#tag"/></svg>吊牌</button>
+        <button data-layout="fold" aria-label="折页视图" aria-pressed="false"><svg aria-hidden="true"><use href="#fold"/></svg>折页</button>
+      </div>
+    </div>
+    <div class="shelf" data-view="tags"></div>
+    <footer><div class="sign"><svg aria-hidden="true"><use href="#bloom"/></svg><span>Thanks for visiting!</span></div><a class="home-link" href="#home">回到封面<svg aria-hidden="true"><use href="#arrow"/></svg></a></footer>
+  </section>
+</main>
+<dialog class="resume" aria-labelledby="cv-name">
+  <header class="view-head">
+    <a href="#home" class="return-cover head-action"><svg aria-hidden="true"><use href="#chevron"/></svg>返回封面</a>
+    <div class="view-label mono"><svg aria-hidden="true"><use href="#bloom"/></svg> RESUME</div>
+    <a href="#works" class="cv-works head-action">浏览作品<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </header>
+  <article class="cv-paper">
+    <section class="cv-profile">
+      <div class="snapshot"><img src="assets/images/snapshot.webp" alt="简历里的黑白拍立得和笑脸胶带" width="952" height="675"></div>
+      <p class="cv-title">视觉设计 <i></i> UI/UX 设计</p>
+      <h1 id="cv-name">DanDan Zhao<span>.</span></h1>
+      <p class="story">我关注用户在操作中犹豫的那一刻。从梳理信息层级到打磨交互反馈，我希望设计既能帮人顺利完成任务，也有让人记住的视觉细节。</p>
+      <div class="skills">
+        <h2>专业技能</h2>
+        <div class="labels"><span>视觉设计</span><span>UI 设计</span><span>AIGC</span><span>运营设计</span><span>IP 设计</span><span>平面设计</span></div>
+        <p class="software">Figma　Photoshop　Illustrator　After Effects</p>
+      </div>
+    </section>
+    <section class="cv-body">
+      <h2 class="row-heading"><svg aria-hidden="true"><use href="#sun"/></svg>项目经历 <small>EXPERIENCE</small></h2>
+      <section class="cv-entry">
+        <div class="row-title"><h3>核桃编程 <span>创课平台</span></h3><time>2026.06 — 09</time></div>
+        <p class="position">课程视频编辑工具 · 从 0 到 1 的体验设计</p>
+        <ul>
+          <li>梳理教研老师和后期剪辑师的协作流程，定位需求传递、专业工具上手和重复编辑中的问题。</li>
+          <li>用 Remotion 探索视频生成，借助 Codex 与 Figma Make 制作编辑器原型，验证课程内容能否按组件编辑。</li>
+          <li>参与功能测试，整理测试文档与功能说明，提出 <strong>25+</strong> 条体验优化建议，协助推进客户端迭代。</li>
+        </ul>
+        <a href="#project/lesson">查看创课平台<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </section>
+      <section class="cv-entry">
+        <div class="row-title"><h3>好省 App</h3><time>2026.01 — 03</time></div>
+        <p class="position">移动端 UI 与交互体验设计</p>
+        <ul>
+          <li>围绕「下单返利」调研用户行为，梳理查询返利、提现和任务激励的操作路径，设计交互改版方案。</li>
+          <li>遵循产品设计规范，用 Figma 完成全流程高保真界面，搭建可复用组件库，统一控件样式和交互反馈。</li>
+        </ul>
+        <a href="#project/haosheng">查看好省 App<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </section>
+      <h2 class="row-heading education"><svg aria-hidden="true"><use href="#sun"/></svg>教育经历 <small>EDUCATION</small></h2>
+      <section class="cv-entry school">
+        <div class="row-title"><h3>莆田学院</h3><time>2024.06 — 至今</time></div>
+        <p class="position">视觉传达设计 · 本科</p>
+        <p>2024 年绩点排名前 5%，获院级一等奖学金、国家励志奖学金。</p>
+      </section>
+    </section>
+  </article>
+  <a href="#works" class="more-works">浏览全部作品<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</dialog>
+<dialog class="viewer" aria-labelledby="project-heading">
+  <header class="view-head">
+    <a class="head-action close-view" href="#works"><svg aria-hidden="true"><use href="#tiles"/></svg>全部作品</a>
+    <nav class="project-dots" aria-label="快速切换项目"></nav>
+    <button class="round exit-view" aria-label="关闭项目"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <div class="read-progress"></div>
+  </header>
+  <div class="spread">
+    <aside class="info">
+      <p class="eyebrow"><svg aria-hidden="true"><use href="#sun"/></svg><span class="project-type"></span></p>
+      <h2 id="project-heading"></h2>
+      <p class="caption"></p><p class="lead"></p>
+      <nav aria-label="项目章节" class="contents"></nav>
+      <div class="page-index">
+        <span class="counter mono"></span>
+        <div class="page-steps">
+          <button class="page-prev round" aria-label="上一页"><svg aria-hidden="true"><use href="#chevron"/></svg></button>
+          <button class="page-next round" aria-label="下一页"><svg aria-hidden="true"><use href="#chevron"/></svg></button>
+        </div>
+      </div>
+    </aside>
+    <div class="mobile-contents">
+      <select aria-label="选择章节"></select><span class="counter mono"></span>
+      <button class="mobile-zoom" aria-label="放大当前页"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+    </div>
+    <div class="gallery">
+      <div class="sheets"></div>
+      <div class="view-foot"><button class="first-page">回到开头 ↑</button><a href="#works" class="next-project">下一个项目<span></span><svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+    </div>
+  </div>
+</dialog>
+<dialog class="lightbox" aria-label="作品大图">
+  <div class="zoom-canvas" tabindex="0"></div>
+  <div class="zoom-tools"><button aria-label="缩小图片" data-zoom="out">−</button><button aria-label="恢复适合屏幕的大小" data-zoom="fit">100%</button><button aria-label="放大图片" data-zoom="in">+</button></div>
+  <button class="round zoom-exit" aria-label="关闭大图"><svg><use href="#close"/></svg></button>
+</dialog>
+</body>
+</html>
+
